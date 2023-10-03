@@ -1,1 +1,0 @@
-To turn backpacks on/off, use `/menu` and set `Enable Backpacks` to `false`.
